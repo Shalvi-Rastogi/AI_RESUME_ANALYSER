@@ -1,0 +1,33 @@
+JOHN DOE
+Senior Software Developer
+
+PROFESSIONAL SUMMARY
+Experienced software developer with 5+ years in web development and data analysis. 
+Proficient in modern programming languages and frameworks with a passion for building scalable applications.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, JavaScript, TypeScript, Java
+• Web Frameworks: Django, Flask, React, Node.js
+• Databases: PostgreSQL, MySQL, MongoDB
+• Cloud Platforms: AWS, Google Cloud
+• Tools: Git, Docker, Jenkins, VS Code
+• Data Science: Pandas, NumPy, Scikit-learn, Matplotlib
+
+WORK EXPERIENCE
+Senior Software Developer | TechCorp Inc. | 2021 - Present
+• Developed and maintained web applications using Python and React
+• Implemented REST APIs serving 10,000+ daily active users
+• Optimized database queries resulting in 40% performance improvement
+• Collaborated with cross-functional teams using Agile methodology
+
+Software Developer | StartupXYZ | 2019 - 2021
+• Built full-stack applications using Django and JavaScript
+• Integrated third-party APIs and payment processing systems
+• Participated in code reviews and maintained high code quality standards
+
+EDUCATION
+Bachelor of Science in Computer Science | University of Technology | 2015 - 2019
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect
+• Google Cloud Professional Data Engineer

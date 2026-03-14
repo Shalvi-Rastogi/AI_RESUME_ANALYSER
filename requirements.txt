@@ -1,0 +1,12 @@
+pandas>=1.5.0
+scikit-learn>=1.3.0
+nltk>=3.8
+streamlit>=1.28.0
+numpy>=1.24.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+PyPDF2>=3.0.0
+# IMPORTANT: Use python-docx, NOT docx (they are different packages)
+python-docx>=0.8.11
+plotly>=5.17.0

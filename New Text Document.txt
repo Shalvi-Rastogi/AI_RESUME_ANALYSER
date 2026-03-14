@@ -1,0 +1,4 @@
+venv
+scikitlearn
+streamlit 
+pandas
